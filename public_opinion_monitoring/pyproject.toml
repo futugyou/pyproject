@@ -11,7 +11,7 @@ dependencies = [
     "jieba>=0.42.1",
     "neo4j>=5.28.2",
     "openai>=1.99.6",
-    "pip>=25.2",
+    "pip>=26.0",
     "py2neo>=2021.2.4",
     "pydantic>=2.11.7",
     "pypandoc>=1.15",
@@ -20,5 +20,5 @@ dependencies = [
     "setuptools>=80.9.0",
     "spacy>=3.8.7",
     "tqdm>=4.67.1",
-    "wheel>=0.45.1",
+    "wheel>=0.46.2",
 ]
